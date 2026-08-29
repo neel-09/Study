@@ -1,0 +1,10 @@
+numpy
+scikit-learn
+seaborn
+matplotlib
+pandas
+plotly
+nbformat
+nltk
+spacy
+tensorflow[and-cuda]
